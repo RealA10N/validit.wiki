@@ -1,7 +1,7 @@
 * [Home](./Home)
 * [Getting Started](./Getting-Started)
 * [Modules](./Modules)
-  * Template
-  * TemplateList
-  * TemplateDict
-  * TemplateOptional
+  * [Template](./Modules#the-template-module)
+  * [TemplateList](./Modules#the-templatelist-module)
+  * [TemplateDict](./Modules#the-templatedict-module)
+  * [TemplateOptional](./Modules#the-templateoptional-module)

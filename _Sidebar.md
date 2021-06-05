@@ -1,6 +1,6 @@
-* [Home](../Home)
-* [Getting Started](../Getting-Started)
-* [Modules](../Modules)
+* [Home](./Home)
+* [Getting Started](./Getting-Started)
+* [Modules](./Modules)
   * Template
   * TemplateList
   * TemplateDict

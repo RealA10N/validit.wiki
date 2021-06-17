@@ -1,4 +1,4 @@
-In this section, we will go over everything you need to know to start creating your own configuration templates using the Python _configTemplate_ module.
+In this section, we will go over everything you need to know to start creating your own templates using the Python _validit_ module.
 
 # Installation
 

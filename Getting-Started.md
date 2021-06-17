@@ -30,7 +30,7 @@ pip install validit[all]         # all available file formats
 ```
 
 
-## Using validit as a dependency 🤠
+## Using validit as a dependency
 
 _validit_ is still under active development, and some core features
 may change substantially in the near future.
